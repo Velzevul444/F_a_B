@@ -1,0 +1,31 @@
+.wrapper {
+  background: #0f172a;
+  color: #f1f5f9;
+  min-height: 100vh;
+  padding: 40px;
+}
+.wrapper .grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 16px;
+}
+.wrapper .card {
+  border-radius: 12px;
+  padding: 16px;
+  background: #1e293b;
+  border: 1px solid #6366f1;
+}
+.wrapper .card .price {
+  color: #6366f1;
+  font-weight: bold;
+}
+.wrapper .card button {
+  margin-top: 10px;
+  background: #6366f1;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  cursor: pointer;
+}
+
+/*# sourceMappingURL=page.css.map */

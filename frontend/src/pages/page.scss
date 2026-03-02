@@ -1,0 +1,41 @@
+$main: #6366f1;
+$bg: #0f172a;
+$text: #f1f5f9;
+
+@mixin card {
+	border-radius: 12px;
+	padding: 16px;
+	background: #1e293b;
+}
+
+.wrapper {
+	background: $bg;
+	color: $text;
+	min-height: 100vh;
+	padding: 40px;
+
+	.grid {
+		display: grid;
+		grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+		gap: 16px;
+	}
+
+	.card {
+		@include card;
+		border: 1px solid $main;
+
+		.price {
+			color: $main;
+			font-weight: bold;
+		}
+
+		button {
+			margin-top: 10px;
+			background: $main;
+			color: white;
+			border: none;
+			padding: 6px 10px;
+			cursor: pointer;
+		}
+	}
+}
