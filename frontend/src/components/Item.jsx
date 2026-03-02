@@ -5,7 +5,7 @@ export default function Item({ data, onDelete }) {
 			<p>{data.description}</p>
 			<div className="price">{data.price} ₽</div>
 			<div className="stock">Осталось: {data.stock}</div>
-			<button onClick={() => onDelete(data.id)}>Удалить</button>
+			{onDelete && <button onClick={() => onDelete(data.id)}>Удалить</button>}
 		</div>
 	);
 }

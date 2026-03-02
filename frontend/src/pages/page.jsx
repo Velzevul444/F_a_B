@@ -21,7 +21,7 @@ export default function Page() {
 	};
 
 	return (
-		<div className="wrapper">
+<div className="wrapper">
 			<h1>Интернет-магазин</h1>
 			<List items={products} onDelete={remove} />
 		</div>
