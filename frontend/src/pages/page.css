@@ -1,31 +1,63 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap");
+body, .wrapper {
+  font-family: "Roboto", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
 .wrapper {
-  background: #0f172a;
-  color: #f1f5f9;
+  background: #f7f7f7;
+  color: #333;
   min-height: 100vh;
   padding: 40px;
 }
+.wrapper h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 2rem;
+}
 .wrapper .grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
-  gap: 16px;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 24px;
 }
 .wrapper .card {
-  border-radius: 12px;
-  padding: 16px;
-  background: #1e293b;
-  border: 1px solid #6366f1;
+  background: white;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  border: 1px solid #ddd;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.wrapper .card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+.wrapper .card h3 {
+  margin-top: 0;
 }
 .wrapper .card .price {
-  color: #6366f1;
-  font-weight: bold;
+  color: #e67e22;
+  font-weight: 700;
+}
+.wrapper .card .stock {
+  font-size: 0.9rem;
+  color: #666;
+  margin-top: 4px;
 }
 .wrapper .card button {
   margin-top: 10px;
-  background: #6366f1;
+  background: #e67e22;
   color: white;
   border: none;
-  padding: 6px 10px;
+  padding: 8px 12px;
+  border-radius: 4px;
   cursor: pointer;
+  transition: background 0.2s;
+}
+.wrapper .card button:hover {
+  background: rgb(191.3536585366, 101.3048780488, 21.6463414634);
 }
 
-/*# sourceMappingURL=page.css.map */
